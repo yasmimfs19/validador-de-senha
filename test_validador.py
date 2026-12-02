@@ -5,3 +5,6 @@ def test_senha_true():
 
 def test_senha_false():
   assert validador_senha("Senha!") is False
+
+def test_senha_sem_maiuscula():
+  assert validador_senha("yasmimfraga!") is False
