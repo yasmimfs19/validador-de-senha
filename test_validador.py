@@ -8,3 +8,6 @@ def test_senha_false():
 
 def test_senha_sem_maiuscula():
   assert validador_senha("yasmimfraga!") is False
+
+def test_senha_sem_minuscula():
+  assert validador_senha('YASMIMFRAGA!') is False 
