@@ -11,3 +11,6 @@ def test_senha_sem_maiuscula():
 
 def test_senha_sem_minuscula():
   assert validador_senha('YASMIMFRAGA!') is False 
+
+def test_senha_sem_especial():
+  assert validador_senha('YasmimFraga') is False
